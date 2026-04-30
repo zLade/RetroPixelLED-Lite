@@ -1,6 +1,6 @@
 # 🕹️ Intégration avec Batocera (Mode Arcade Lite)
 
-Le **Mode Arcade** de la version Lite permet à votre matrice LED de fonctionner comme une enseigne dynamique. Le panneau détecte automatiquement le jeu lancé dans **Batocera** et affiche son logo au f[...]
+Le **Mode Arcade** de la version Lite permet à votre matrice LED de fonctionner comme une enseigne dynamique. Le panneau détecte automatiquement le jeu lancé dans **Batocera** et affiche son logo au format **BMP 24 bits**
 
 ---
 
